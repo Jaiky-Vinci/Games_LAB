@@ -1,0 +1,329 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4ab37e1080b8204196a01ef63ee0663, type: 3}
+  m_Name: Level01_OldQuarter
+  m_EditorClassIdentifier: 
+  levelId: level_01
+  levelIndex: 0
+  titleRu: "1. \u0421\u0442\u0430\u0440\u044B\u0439 \u043A\u0432\u0430\u0440\u0442\u0430\u043B"
+  titleEn: 1. Old Quarter
+  unlockTargetLevelId: level_02
+  backgroundSprite: {fileID: 21300000, guid: da79b9bd5f2ac074389acc0f916ae967, type: 3}
+  musicClip: {fileID: 8300000, guid: 90e9831260eb050428927b9a93389fe2, type: 3}
+  maxZoom: 3.8
+  placements:
+  - instanceId: level_01_cucumber
+    item: {fileID: 11400000, guid: db34d1854a484324496fc4efc4a23a49, type: 2}
+    normalizedPosition: {x: 0.14078148, y: 0.6727888}
+    scale: 0.72
+    rotationZ: 7.1737943
+    sortingOrder: 12
+  - instanceId: level_01_top_hat_1
+    item: {fileID: 11400000, guid: c8c4a4ac59d2e7e40a4cee56e9adf9ab, type: 2}
+    normalizedPosition: {x: 0.25124216, y: 0.56286204}
+    scale: 0.6065425
+    rotationZ: -6.9655876
+    sortingOrder: 7
+  - instanceId: level_01_top_hat_2
+    item: {fileID: 11400000, guid: c8c4a4ac59d2e7e40a4cee56e9adf9ab, type: 2}
+    normalizedPosition: {x: 0.36134088, y: 0.27297512}
+    scale: 0.69828707
+    rotationZ: -0.6855185
+    sortingOrder: 8
+  - instanceId: level_01_top_hat_3
+    item: {fileID: 11400000, guid: c8c4a4ac59d2e7e40a4cee56e9adf9ab, type: 2}
+    normalizedPosition: {x: 0.8854517, y: 0.36418554}
+    scale: 0.70650494
+    rotationZ: 2.9594867
+    sortingOrder: 6
+  - instanceId: level_01_cane_1
+    item: {fileID: 11400000, guid: f1e4138c823ec254f95a8ac05196c9b6, type: 2}
+    normalizedPosition: {x: 0.7288729, y: 0.27385664}
+    scale: 0.64946896
+    rotationZ: -3.8854845
+    sortingOrder: 7
+  - instanceId: level_01_cane_2
+    item: {fileID: 11400000, guid: f1e4138c823ec254f95a8ac05196c9b6, type: 2}
+    normalizedPosition: {x: 0.7551837, y: 0.37871888}
+    scale: 0.606765
+    rotationZ: 6.1779943
+    sortingOrder: 8
+  - instanceId: level_01_cane_3
+    item: {fileID: 11400000, guid: f1e4138c823ec254f95a8ac05196c9b6, type: 2}
+    normalizedPosition: {x: 0.4855617, y: 0.1819727}
+    scale: 0.6593512
+    rotationZ: -9.115008
+    sortingOrder: 6
+  - instanceId: level_01_pocket_watch_1
+    item: {fileID: 11400000, guid: fff5933ce820c2140b82834fc8d0e636, type: 2}
+    normalizedPosition: {x: 0.87746406, y: 0.6645902}
+    scale: 0.65606177
+    rotationZ: 10.868215
+    sortingOrder: 7
+  - instanceId: level_01_pocket_watch_2
+    item: {fileID: 11400000, guid: fff5933ce820c2140b82834fc8d0e636, type: 2}
+    normalizedPosition: {x: 0.110197544, y: 0.7618168}
+    scale: 0.73270494
+    rotationZ: -9.639489
+    sortingOrder: 8
+  - instanceId: level_01_pocket_watch_3
+    item: {fileID: 11400000, guid: fff5933ce820c2140b82834fc8d0e636, type: 2}
+    normalizedPosition: {x: 0.3860591, y: 0.7452713}
+    scale: 0.6669617
+    rotationZ: 9.967499
+    sortingOrder: 6
+  - instanceId: level_01_gas_lantern_1
+    item: {fileID: 11400000, guid: 7fedc7a3832796d429fd03f68ac28e40, type: 2}
+    normalizedPosition: {x: 0.37973326, y: 0.5820035}
+    scale: 0.68948615
+    rotationZ: 8.461232
+    sortingOrder: 7
+  - instanceId: level_01_gas_lantern_2
+    item: {fileID: 11400000, guid: 7fedc7a3832796d429fd03f68ac28e40, type: 2}
+    normalizedPosition: {x: 0.38760158, y: 0.17693578}
+    scale: 0.5884383
+    rotationZ: 4.5482388
+    sortingOrder: 8
+  - instanceId: level_01_gas_lantern_3
+    item: {fileID: 11400000, guid: 7fedc7a3832796d429fd03f68ac28e40, type: 2}
+    normalizedPosition: {x: 0.5050153, y: 0.7385107}
+    scale: 0.5860798
+    rotationZ: 9.442061
+    sortingOrder: 6
+  - instanceId: level_01_parasol_1
+    item: {fileID: 11400000, guid: 6022a99aa16e3e142aaba3e9c4f969ad, type: 2}
+    normalizedPosition: {x: 0.7189925, y: 0.6714219}
+    scale: 0.6699441
+    rotationZ: 7.650627
+    sortingOrder: 7
+  - instanceId: level_01_parasol_2
+    item: {fileID: 11400000, guid: 6022a99aa16e3e142aaba3e9c4f969ad, type: 2}
+    normalizedPosition: {x: 0.7475748, y: 0.20980665}
+    scale: 0.59749126
+    rotationZ: -11.505903
+    sortingOrder: 8
+  - instanceId: level_01_parasol_3
+    item: {fileID: 11400000, guid: 6022a99aa16e3e142aaba3e9c4f969ad, type: 2}
+    normalizedPosition: {x: 0.6236887, y: 0.26215744}
+    scale: 0.67867064
+    rotationZ: 5.879366
+    sortingOrder: 6
+  - instanceId: level_01_teapot_1
+    item: {fileID: 11400000, guid: 8357abc8f0650094d8220d7f5206b6fe, type: 2}
+    normalizedPosition: {x: 0.118249826, y: 0.17947654}
+    scale: 0.6520224
+    rotationZ: 5.628824
+    sortingOrder: 7
+  - instanceId: level_01_teapot_2
+    item: {fileID: 11400000, guid: 8357abc8f0650094d8220d7f5206b6fe, type: 2}
+    normalizedPosition: {x: 0.6051438, y: 0.09100356}
+    scale: 0.58814895
+    rotationZ: 6.0343266
+    sortingOrder: 8
+  - instanceId: level_01_teapot_3
+    item: {fileID: 11400000, guid: 8357abc8f0650094d8220d7f5206b6fe, type: 2}
+    normalizedPosition: {x: 0.8757067, y: 0.081156254}
+    scale: 0.6704488
+    rotationZ: 1.3036495
+    sortingOrder: 6
+  - instanceId: level_01_teapot_4
+    item: {fileID: 11400000, guid: 8357abc8f0650094d8220d7f5206b6fe, type: 2}
+    normalizedPosition: {x: 0.884422, y: 0.2805008}
+    scale: 0.675995
+    rotationZ: 7.2276444
+    sortingOrder: 7
+  - instanceId: level_01_brass_key_1
+    item: {fileID: 11400000, guid: 3de694e943b9ead47802c6704ce496e8, type: 2}
+    normalizedPosition: {x: 0.22173733, y: 0.30575842}
+    scale: 0.68448883
+    rotationZ: 6.4499645
+    sortingOrder: 7
+  - instanceId: level_01_brass_key_2
+    item: {fileID: 11400000, guid: 3de694e943b9ead47802c6704ce496e8, type: 2}
+    normalizedPosition: {x: 0.10389748, y: 0.27015224}
+    scale: 0.64188546
+    rotationZ: 5.248726
+    sortingOrder: 8
+  - instanceId: level_01_brass_key_3
+    item: {fileID: 11400000, guid: 3de694e943b9ead47802c6704ce496e8, type: 2}
+    normalizedPosition: {x: 0.61156744, y: 0.45179442}
+    scale: 0.70720404
+    rotationZ: -10.720121
+    sortingOrder: 6
+  - instanceId: level_01_brass_key_4
+    item: {fileID: 11400000, guid: 3de694e943b9ead47802c6704ce496e8, type: 2}
+    normalizedPosition: {x: 0.8645518, y: 0.4932047}
+    scale: 0.6652898
+    rotationZ: -3.8082082
+    sortingOrder: 7
+  - instanceId: level_01_letter_1
+    item: {fileID: 11400000, guid: b709f75e08bbce8489fd10ead9482534, type: 2}
+    normalizedPosition: {x: 0.13036364, y: 0.3820667}
+    scale: 0.7362259
+    rotationZ: 0.92059135
+    sortingOrder: 7
+  - instanceId: level_01_letter_2
+    item: {fileID: 11400000, guid: b709f75e08bbce8489fd10ead9482534, type: 2}
+    normalizedPosition: {x: 0.7717862, y: 0.45978063}
+    scale: 0.59201545
+    rotationZ: 1.9967573
+    sortingOrder: 8
+  - instanceId: level_01_letter_3
+    item: {fileID: 11400000, guid: b709f75e08bbce8489fd10ead9482534, type: 2}
+    normalizedPosition: {x: 0.24320342, y: 0.67231935}
+    scale: 0.6711645
+    rotationZ: -0.25138077
+    sortingOrder: 6
+  - instanceId: level_01_letter_4
+    item: {fileID: 11400000, guid: b709f75e08bbce8489fd10ead9482534, type: 2}
+    normalizedPosition: {x: 0.628893, y: 0.67389184}
+    scale: 0.6979767
+    rotationZ: 8.166018
+    sortingOrder: 7
+  - instanceId: level_01_letter_5
+    item: {fileID: 11400000, guid: b709f75e08bbce8489fd10ead9482534, type: 2}
+    normalizedPosition: {x: 0.64538926, y: 0.57191}
+    scale: 0.71532875
+    rotationZ: -0.56686103
+    sortingOrder: 8
+  - instanceId: level_01_newspaper_1
+    item: {fileID: 11400000, guid: a859a9983101a584caf71ca840276169, type: 2}
+    normalizedPosition: {x: 0.23162055, y: 0.19935854}
+    scale: 0.6074829
+    rotationZ: 8.301004
+    sortingOrder: 7
+  - instanceId: level_01_newspaper_2
+    item: {fileID: 11400000, guid: a859a9983101a584caf71ca840276169, type: 2}
+    normalizedPosition: {x: 0.8770123, y: 0.74710935}
+    scale: 0.7254857
+    rotationZ: 11.325117
+    sortingOrder: 8
+  - instanceId: level_01_newspaper_3
+    item: {fileID: 11400000, guid: a859a9983101a584caf71ca840276169, type: 2}
+    normalizedPosition: {x: 0.73660094, y: 0.57028496}
+    scale: 0.6622386
+    rotationZ: -2.073747
+    sortingOrder: 6
+  - instanceId: level_01_newspaper_4
+    item: {fileID: 11400000, guid: a859a9983101a584caf71ca840276169, type: 2}
+    normalizedPosition: {x: 0.86733806, y: 0.581273}
+    scale: 0.69542605
+    rotationZ: -1.8646188
+    sortingOrder: 7
+  - instanceId: level_01_newspaper_5
+    item: {fileID: 11400000, guid: a859a9983101a584caf71ca840276169, type: 2}
+    normalizedPosition: {x: 0.26462096, y: 0.39167204}
+    scale: 0.62916416
+    rotationZ: 6.273862
+    sortingOrder: 8
+  - instanceId: level_01_coffee_cup_1
+    item: {fileID: 11400000, guid: 42b14b75c852d9b47930816e7544092e, type: 2}
+    normalizedPosition: {x: 0.2802817, y: 0.7496663}
+    scale: 0.5910843
+    rotationZ: 5.374944
+    sortingOrder: 7
+  - instanceId: level_01_coffee_cup_2
+    item: {fileID: 11400000, guid: 42b14b75c852d9b47930816e7544092e, type: 2}
+    normalizedPosition: {x: 0.48696536, y: 0.3718511}
+    scale: 0.6420059
+    rotationZ: -2.3979065
+    sortingOrder: 8
+  - instanceId: level_01_coffee_cup_3
+    item: {fileID: 11400000, guid: 42b14b75c852d9b47930816e7544092e, type: 2}
+    normalizedPosition: {x: 0.35846815, y: 0.11290628}
+    scale: 0.6597417
+    rotationZ: 5.81662
+    sortingOrder: 6
+  - instanceId: level_01_coffee_cup_4
+    item: {fileID: 11400000, guid: 42b14b75c852d9b47930816e7544092e, type: 2}
+    normalizedPosition: {x: 0.8830562, y: 0.19731309}
+    scale: 0.6219611
+    rotationZ: 9.9729595
+    sortingOrder: 7
+  - instanceId: level_01_coffee_cup_5
+    item: {fileID: 11400000, guid: 42b14b75c852d9b47930816e7544092e, type: 2}
+    normalizedPosition: {x: 0.52658266, y: 0.49435663}
+    scale: 0.6545227
+    rotationZ: -3.9829867
+    sortingOrder: 8
+  - instanceId: level_01_old_book_1
+    item: {fileID: 11400000, guid: 23ce0df90b57556459d15e2379b53624, type: 2}
+    normalizedPosition: {x: 0.5223862, y: 0.28235564}
+    scale: 0.72311753
+    rotationZ: 11.632091
+    sortingOrder: 7
+  - instanceId: level_01_old_book_2
+    item: {fileID: 11400000, guid: 23ce0df90b57556459d15e2379b53624, type: 2}
+    normalizedPosition: {x: 0.77933884, y: 0.7649988}
+    scale: 0.6376572
+    rotationZ: -6.700168
+    sortingOrder: 8
+  - instanceId: level_01_old_book_3
+    item: {fileID: 11400000, guid: 23ce0df90b57556459d15e2379b53624, type: 2}
+    normalizedPosition: {x: 0.4746534, y: 0.6664877}
+    scale: 0.7147782
+    rotationZ: 1.703098
+    sortingOrder: 6
+  - instanceId: level_01_old_book_4
+    item: {fileID: 11400000, guid: 23ce0df90b57556459d15e2379b53624, type: 2}
+    normalizedPosition: {x: 0.7208104, y: 0.07950698}
+    scale: 0.7312785
+    rotationZ: -11.196156
+    sortingOrder: 7
+  - instanceId: level_01_old_book_5
+    item: {fileID: 11400000, guid: 23ce0df90b57556459d15e2379b53624, type: 2}
+    normalizedPosition: {x: 0.51249576, y: 0.58716893}
+    scale: 0.6080313
+    rotationZ: 11.054751
+    sortingOrder: 8
+  - instanceId: level_01_old_book_6
+    item: {fileID: 11400000, guid: 23ce0df90b57556459d15e2379b53624, type: 2}
+    normalizedPosition: {x: 0.2458007, y: 0.46424273}
+    scale: 0.73954874
+    rotationZ: -6.9436717
+    sortingOrder: 6
+  - instanceId: level_01_candle_1
+    item: {fileID: 11400000, guid: 42ea53214c31149479153c2a572ceb7c, type: 2}
+    normalizedPosition: {x: 0.11278688, y: 0.48586}
+    scale: 0.7249
+    rotationZ: -9.865815
+    sortingOrder: 7
+  - instanceId: level_01_candle_2
+    item: {fileID: 11400000, guid: 42ea53214c31149479153c2a572ceb7c, type: 2}
+    normalizedPosition: {x: 0.23949644, y: 0.114788845}
+    scale: 0.64120805
+    rotationZ: 6.0982466
+    sortingOrder: 8
+  - instanceId: level_01_candle_3
+    item: {fileID: 11400000, guid: 42ea53214c31149479153c2a572ceb7c, type: 2}
+    normalizedPosition: {x: 0.3590286, y: 0.4873675}
+    scale: 0.72269857
+    rotationZ: 4.348215
+    sortingOrder: 6
+  - instanceId: level_01_candle_4
+    item: {fileID: 11400000, guid: 42ea53214c31149479153c2a572ceb7c, type: 2}
+    normalizedPosition: {x: 0.38432014, y: 0.40005893}
+    scale: 0.6207611
+    rotationZ: 11.356571
+    sortingOrder: 7
+  - instanceId: level_01_candle_5
+    item: {fileID: 11400000, guid: 42ea53214c31149479153c2a572ceb7c, type: 2}
+    normalizedPosition: {x: 0.6300268, y: 0.19285734}
+    scale: 0.7395654
+    rotationZ: -3.0547764
+    sortingOrder: 8
+  - instanceId: level_01_candle_6
+    item: {fileID: 11400000, guid: 42ea53214c31149479153c2a572ceb7c, type: 2}
+    normalizedPosition: {x: 0.64183396, y: 0.73598766}
+    scale: 0.69936836
+    rotationZ: 6.5196095
+    sortingOrder: 6
